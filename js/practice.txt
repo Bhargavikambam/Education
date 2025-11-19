@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<head>
+    <title>vsoft</title>
+</head>
+<body>
+    <header>
+        <div>
+            <img src="logo" alt="">
+        </div>
+        <div>
+            <img src="search" alt="">
+            <ul>
+                <li>home</li>
+                <li>services</li>
+                <li>projects</li>
+                <li>pages</li>
+                <li>blog</li>
+                <li>contant</li>
+            </ul>
+        </div>
+    </header>
+    <section>
+        <div>
+            <img src="" alt="">
+        </div>
+        <div>
+            <h3>Expert Handyman & Remodeling</h3>
+            <p>Integer consectetur dapibus nisi, et faucibus augue obortis ut. Proiquis portitor sens. Donec ultrices felis quis tincidunt</p>
+            <a href="">learn more</a>
+            <a href="">get a quite</a>
+        </div>
+    </section>
+    <section>
+        <div>
+            <h5>we have 13 years of expirience in auhandy</h5>
+        </div>
+        <div><img src="" alt="mobile"><h5>=123 568 8967</h5></div>
+    </section>
+    <section>
+        <div><img src="" alt=""></div>
+        <div><h2>WHY CHOOSE US</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas nec ligula temp cursus justo eu, blandit quam. Sed viverra, quam ut maximus porta, lorem bibendum metus, et eleifend mi nunc ac arcu facilisis lorem urna eu quam.</p>
+            <div>
+                <img src="" alt="">
+                <h5>Easy To Customize</h5>
+                <p>Mauris efficitur mi eu nisi venenatis vestibulum sit tellus.</p>
+                <img src="" alt="">
+                <h5>24/7 Support Service</h5>
+                <p>Aliquam vel felis quis ipsum fermentum sollicitudin ege.</p>
+            </div>
+            <div>
+                <img src="" alt="">
+                <h5>Gift For Loyal Customers</h5>
+                <p>Ut imperdiet libero sed tel pretium convallis quis lectus.</p>
+                <img src="" alt="">
+                <h5>Favorite Customers</h5>
+                <p>Lorem ipsum dolor sit a consectetur adipiscing.</p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h1>OUR SERVICES</h1>
+        <div>
+            <img src="" alt="">
+            <h5>Engine Repairs</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <div>
+            <img src="" alt="">
+            <h5>Electrical</h5>
+            <p>Donec malesuada, purus a viverra sodales le purus lobontis</p>
+        </div>
+        <div>
+            <img src="" alt="">
+            <h5>Plumbing</h5>
+            <p>Praesent dignissim mattis mauris.
+                Sed finibus elementu</p>
+        </div>
+        <div>
+            <img src="" alt="">
+            <h5>Repair House</h5>
+            <p>Phasellus venenatis mauris eget isque tincidunt</p>
+        </div>
+        <a href="">VIEW ALL SERVICES</a>
+    </section>
+    <section>
+        <h1>OUR SERVICES</h1>
+        <a href="">ALL</a>
+        <ul>
+            <li>engine repair</li>
+            <li>electrical</li>
+            <li>plumbing</li>
+            <li>repair house</li>
+            <li>wall paint</li>
+        </ul>
+        <div>
+            <img src="" alt="">
+            <img src="" alt="">
+        </div>
+        <div>
+            <img src="" alt="">
+            <img src="" alt="">
+        </div>
+        <div>
+            <img src="" alt="">
+            <img src="" alt="">
+        </div>
+        <a href="">VIEW ALL SERVICES</a>
+    </section>
+    <section>
+        <h3>YOU HAVE SOME PROBLEMS IN HOUSING?</h3>
+        <a href="">+1 23 568 8967</a>
+    </section>
+    <section>
+        <div>
+            <img src="" alt="">
+        </div>
+        <div>
+            <h5>your name</h5>
+            <h5>your subjects</h5>
+            <h5>your email</h5>
+            <h5>your phone number</h5>
+            <h5>description services needed</h5>
+            <a href="">SUBMIT</a>
+        </div>
+    </section>
+    <footer>
+        <div>
+            <h5>CONTACT US</h5>
+            <ul>
+                <li><img src="" alt=""> <h6>+ 1 23 567 8596
+                    Support 24/7 Weekdays</h6></li>
+                <li><img src="" alt=""> <h6>AUHandy Tower, New York, NY 10013, USA</h6></li>
+                <li><img src="" alt=""> <h6>info@example.com</h6></li>
+                <li><img src="" alt=""> <h6>Weekdays: 09:00am - 06:00pm</h6></li>
+            </ul>
+        </div>
+        <div>
+            <h5>OUR SERVICES</h5>
+            <ul>
+                <li>electrical</li>
+                <li>plumbing</li>
+                <li>engine repair</li>
+                <li>repair house</li>
+                <li>home maintenance</li>
+                <li>wall paint</li>
+            </ul>
+        </div>
+        <div>
+            <ul>
+                <li>installation</li>
+                <li>garden repairs</li>
+                <li>soil drilling</li>
+                <li>support24/7</li>
+                <li>inspection house</li>
+                <li>Remodeling ceillimg</li>
+            </ul>
+        </div>
+        <div>
+            <h4>GET</h4><h3>25%</h3><h4>OFF</h4>
+            <h6>electrical service</h6>
+            <h6>Radeem Code: HANDYHPY28</h6>
+        </div>
+    </footer>
+</body>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Javascript
+        </title>
+    </head>
+    <body>
+        <h1>Java Script</h1>
+    <script>
+
+        function sqr(){
+            let pr = new Promise ((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve(n*n)
+                })
+            })
+            return pr
+        }
+        sqr(2).then((res)=>{
+            console.log(res)
+            return sqr (res)
+        }).then ((res1)=>{
+            console.log(res1)
+            retuen sqr (res1)
+        })
+
+    </script>
+    </body>
+
+</html>

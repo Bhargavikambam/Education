@@ -1,0 +1,204 @@
+.auhandy-1{
+    background-color: black;
+    color: white;
+    padding: 20px 10px 0px 10px;
+}
+.auhandy-1 img {
+    width: 100%;
+}
+.auhandy-2{
+    background-color: gainsboro;
+    padding: 30px 0px 20px 60px;
+}
+.years{
+    justify-content: center;
+}
+.auhandy-2 button{
+    background-color: yellow;
+}
+.auhandy-3{
+    background-color: white;
+    color: black;
+    padding:30px 20px ;
+}
+.auhandy-4{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+}
+.auhandy-5{
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding:40px 0px 20px 0px ;
+}
+.auhandy-6{
+    background-color: black;
+    color: white;
+    padding: 20px 0px 0px 200px;
+}
+.auhandy-7{
+    background-color:antiquewhite;
+    color: black;
+    padding: 40px 20px 30px 20px;
+}
+.auhandy-8{
+    background-color: white;
+    color: black;
+    padding: 30px 10px;
+}
+.cert{
+    padding-left: 60px;
+}
+.housing{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 20px 0px;
+}
+.our{
+    list-style: none;
+}
+.extra{
+    list-style: none;
+    margin-top: 40px;
+}
+.fa-solid.fa-mobile-screen{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-solid.fa-location-dot{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-regular.fa-envelope{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-regular.fa-clock{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-solid.fa-greater-than{
+    margin-right: 10px;
+}
+.get{
+    border: 1px solid yellow;
+    text-align: center;
+    margin-top: 20px;
+}
+.get span{
+    font-size:36px;
+    font-weight: bold;
+    color: yellow;
+}
+.contact-us{
+    text-align: left;
+}
+.icon{
+    margin-right: 10px;
+}
+.flist{
+    grid-area: span;
+    list-style: none;
+}
+.list{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+.location{
+    display: flex;
+    justify-content:space-around;
+    align-items: safe;
+}
+.ser-1{
+    border: 1px solid blue;
+    padding: 25px;
+    margin: 20px 0px;
+}
+a{
+    text-decoration: none;
+}
+.image{
+    flex-basis: 10%;
+    background-color: blue;
+    padding:5px 0px 5px 40px;
+    margin-bottom: 10px;
+}
+input[type="text"] {
+    height: 30px;
+    padding: 10px;
+    margin: 0px 10px 10px 0px;
+}
+input[type="subject"]{
+    height: 30px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+input[type="email"]{
+    height: 30px;
+    padding: 10px;
+    margin: 0px 10px 10px 0px;
+}
+input[type="phone number"]{
+    height: 30px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+textarea{
+    margin-bottom: 10px;
+}
+.btn.btn-submit{
+    border: 1px solid orange;
+    background-color: orange;
+    color: white;
+    padding: 5px 10px;
+}
+.btn.btn-cell{
+    border: 1px solid orange;
+    background-color: orange;
+    color: white;
+    padding: 5px 10px;
+}
+.get-a-quote{
+    margin-left: -100px;
+}
+.our button{
+    border: 1px solid orange;
+    background-color: orange;
+    color: white;
+    padding: 5px 10px;
+    margin-right: 10px;
+}

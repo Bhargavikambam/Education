@@ -1,0 +1,119 @@
+.header{
+    padding: 20px 30px 20px 0px ;
+}
+.text-center{
+    background-color: blue;
+    color: white;
+    padding: 30px;
+}
+.list{
+    list-style: none;
+}
+.sec-2{
+   background-color:white; 
+   padding: 30px;
+}
+.sec-3{
+    background-color:antiquewhite;
+    padding: 30px;
+}
+.footer{
+    background-color: blue;
+    color: white;
+}
+.our{
+    list-style: none;
+}
+.extra{
+    list-style: none;
+    margin-top: 40px;
+}
+.fa-solid.fa-mobile-screen{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-solid.fa-location-dot{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-regular.fa-envelope{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-regular.fa-clock{
+    width: 36px;
+    height: 36px;
+    background-color: yellow;
+    color: black !important;
+    text-align: center;
+    line-height: 36px;
+    border-radius: 36px;
+    margin-right: 5px;
+}
+.fa-solid.fa-greater-than{
+    margin-right: 10px;
+}
+.get{
+    border: 1px solid yellow;
+    text-align: center;
+    margin-top: 20px;
+}
+.get span{
+    font-size:36px;
+    font-weight: bold;
+    color: yellow;
+}
+.images{
+    justify-content:space-evenly;
+}
+.box{
+    border: 1px solid white;
+    background-color: silver;
+    margin-bottom: 10px;
+}
+.parent{
+    position: relative;
+}
+.child{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: black;
+    color: white;
+    width: 305px;
+    text-align: center;
+}
+.contact-us{
+    text-align: left;
+    padding: 40px 20px;
+}
+.icon{
+    margin-right: 20px;
+}
+.button{
+    bottom: 10px;
+    background-color: orange;
+    color: white;
+}
+.btn{
+    background-color: orange;
+    color: white;
+}

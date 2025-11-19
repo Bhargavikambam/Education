@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Todo list</title>
+    <style>
+        body {
+            background-color: deepskyblue;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            padding-top: 100px;
+        }
+
+        .todo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .add {
+            background-color: blue;
+            color: white;
+            padding: 5px 10px;
+            margin: 20px;
+        }
+
+        .self {
+            margin: -50px 50px 0px 0px;
+            background-color: white;
+            color: black;
+            padding-left: 20px;
+            border-radius: 5px;
+        }
+        .oraganize{
+            padding: 5px 20px;
+        }
+        .list{
+            list-style: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div class="todo">
+        <div class="self">
+            <input class="oraganize" type="text" id="taskInput" placeholder="Organize Books">
+            <button class="add" onclick="addtask()">ADD</button>
+            <div>
+                <ul class="list" id="getData"></ul>
+            </div>
+        </div>
+        <div>
+            <h1 style="font-size: 50px;">TO DO LIST</h1>
+            <h3 style="font-size: 40px;">WITH LOCAL STORAGE</h3>
+            <h3 style="font-size: 40px; background-color: black;">HTML, CSS & Javascript</h3>
+        </div>
+    </div>
+
+
+    <script>
+        function addtask(){
+            let text = document.getElementById("taskInput")
+            let getName = text.value.trim()
+
+            let li = document.createElement("li")
+            li.textContent = getName
+
+            document.getElementById("getData").appendChild(li)
+            text.value = " "
+        }
+    </script>
+
+
+</body>
+
+</html>
